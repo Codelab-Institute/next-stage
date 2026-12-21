@@ -1,7 +1,6 @@
-import { existsSync } from "node:fs";
+import { existsSync, globSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import path from "node:path";
-import { globSync } from "glob";
 
 // Get editor from command line arguments
 const editor = process.argv[2] || "cursor"; // Default is cursor

@@ -12,7 +12,6 @@ export function TechStackSection() {
     { label: "Hono", href: "https://hono.dev" },
     { label: "Zod", href: "https://zod.dev" },
     { label: "React Hook Form", href: "https://react-hook-form.com/" },
-    { label: "Markuplint", href: "https://markuplint.dev/" },
     { label: "Biome", href: "https://biomejs.dev/" },
   ] as const;
   return (
@@ -64,9 +63,6 @@ export function TechStackSection() {
             </li>
             <li className="flex items-center gap-2">
               <TechListItem text="Biome for linting and formatting" />
-            </li>
-            <li className="flex items-center gap-2">
-              <TechListItem text="Markuplint for linting HTML" />
             </li>
             <li className="flex items-center gap-2">
               <TechListItem text="AI editor convention files" />

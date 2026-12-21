@@ -39,7 +39,8 @@
       },
       "suspicious": {
         "recommended": true,
-        "noConsole": { "level": "warn", "options": { "allow": ["log"] } }
+        "noConsole": { "level": "warn", "options": { "allow": ["log"] } },
+        "noUnknownAttribute": "error"
       },
       "performance": {
         "recommended": true
@@ -64,6 +65,11 @@
       },
       "a11y": {
         "recommended": true
+      },
+      "nursery": {
+        "noMisplacedListElements": "error",
+        "noObsoleteAttributes": "error",
+        "useControlLabel": "error"
       }
     }
   },

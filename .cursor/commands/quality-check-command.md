@@ -26,7 +26,6 @@ bun run test:unit
 
 Note: `bun run check` now includes:
 - Biome linting and formatting
-- Markuplint validation
 - TypeScript type checking (`tsc --noEmit`)
 
 ## Check Items

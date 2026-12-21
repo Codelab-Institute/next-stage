@@ -129,6 +129,7 @@ src/
 
 ### E2E Testing
 - Playwright for E2E testing
+- Add every new page to `e2e/accessibility.spec.ts`, which runs axe (`@axe-core/playwright`) on it
 - Custom commands and utilities
 - Visual regression testing when needed
 - API mocking capabilities

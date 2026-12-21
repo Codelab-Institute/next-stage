@@ -13,8 +13,8 @@ bun start        # Start production server
 
 ### Code Quality
 ```bash
-bun run lint     # Run all linters (Markuplint + Biome)
-bun run check    # Run Biome check with auto-fixes + Markuplint
+bun run lint     # Run Biome lint
+bun run check    # Run Biome check with auto-fixes + typecheck
 bun run format   # Format code with Biome
 ```
 
@@ -49,14 +49,14 @@ This is a modern Next.js 16.3.6 starter template designed for AI-driven developm
 - **Package Manager**: Bun 1.3.14
 - **Framework**: Next.js 16.3.6 with App Router
 - **Runtime**: React 19.2.8, React DOM 19.2.8
-- **Language**: TypeScript 7.0.2 with strict mode (type-checking via `bun run typecheck`; TypeScript 6.0.3 kept as `typescript` for tooling that needs the JS API)
+- **Language**: TypeScript 7.1.2 with strict mode (type-checking via `bun run typecheck`)
 - **API**: Hono 4.13.0 with @hono/zod-validator 0.7.6
 - **UI**: shadcn/ui with Radix UI primitives
 - **Styling**: Tailwind CSS v4.3.3
 - **Forms**: React Hook Form 7.84.0 + Zod 4.4.3 validation
 - **Icons**: lucide-react 1.28.0
-- **Quality**: Biome 2.3.8 (linting/formatting) + Markuplint 4.18.3
-- **Testing**: Playwright 1.61.1 + Bun test runner
+- **Quality**: Biome 2.3.8 (linting/formatting)
+- **Testing**: Playwright 1.61.1 + axe-core, Bun test runner
 
 ### Key Architectural Patterns
 
@@ -99,7 +99,7 @@ src/
 
 ### Testing Strategy
 - **Unit Tests**: Bun test runner, colocated in `__tests__` directories
-- **E2E Tests**: Playwright in `/e2e` directory
+- **E2E Tests**: Playwright in `/e2e` directory; `e2e/accessibility.spec.ts` runs axe on every page listed there
 - **Pattern**: AAA (Arrange, Act, Assert)
 
 ### Code Conventions

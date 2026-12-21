@@ -9,7 +9,7 @@ alwaysApply: true
 ## Technology Stack
 - **Package Manager**: Bun 1.3.14
 - **Framework**: Next.js 16.3.6 with App Router
-- **Language**: TypeScript 7.0.2 (type-checking; TypeScript 6.0.3 kept as `typescript` for tooling that needs the JS API)
+- **Language**: TypeScript 7.1.2
 - **Runtime**: React 19.2.8, React DOM 19.2.8
 - **UI Components**: shadcn/ui with Radix UI
 - **Styling**: Tailwind CSS 4.3.3
@@ -19,8 +19,8 @@ alwaysApply: true
 - **Form Validation**: Zod 4.4.3
 - **Styling Utilities**: class-variance-authority 0.7.1, clsx 2.1.1, tailwind-merge 3.6.0
 - **Theming**: next-themes 0.4.6
-- **Linting & Formatting**: Biome 2.3.8, markuplint 4.18.3
-- **Testing**: Playwright 1.61.1, Bun test runner
+- **Linting & Formatting**: Biome 2.3.8
+- **Testing**: Playwright 1.61.1 + axe-core, Bun test runner
 - **Icons**: lucide-react 1.28.0
 
 ## Code Style and Structure

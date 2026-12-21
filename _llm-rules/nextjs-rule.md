@@ -20,7 +20,7 @@ alwaysApply: true
 - **Styling Utilities**: class-variance-authority 0.7.1, clsx 2.1.1, tailwind-merge 3.6.0
 - **Theming**: next-themes 0.4.6
 - **Linting & Formatting**: Biome 2.3.8
-- **Testing**: Playwright 1.61.1, Bun test runner
+- **Testing**: Playwright 1.61.1 + axe-core, Bun test runner
 - **Icons**: lucide-react 1.28.0
 
 ## Code Style and Structure

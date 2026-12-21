@@ -56,7 +56,7 @@ This is a modern Next.js 16.3.6 starter template designed for AI-driven developm
 - **Forms**: React Hook Form 7.84.0 + Zod 4.4.3 validation
 - **Icons**: lucide-react 1.28.0
 - **Quality**: Biome 2.3.8 (linting/formatting)
-- **Testing**: Playwright 1.61.1 + Bun test runner
+- **Testing**: Playwright 1.61.1 + axe-core, Bun test runner
 
 ### Key Architectural Patterns
 
@@ -99,7 +99,7 @@ src/
 
 ### Testing Strategy
 - **Unit Tests**: Bun test runner, colocated in `__tests__` directories
-- **E2E Tests**: Playwright in `/e2e` directory
+- **E2E Tests**: Playwright in `/e2e` directory; `e2e/accessibility.spec.ts` runs axe on every page listed there
 - **Pattern**: AAA (Arrange, Act, Assert)
 
 ### Code Conventions

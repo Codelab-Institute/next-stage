@@ -13,7 +13,7 @@
 - Styling: Tailwind CSS 4.3.3
 - Form Management: React Hook Form 7.84.0 + Zod 4.4.3
 - Icons: lucide-react 1.28.0
-- Testing: Playwright 1.61.1 + Bun test runner
+- Testing: Playwright 1.61.1 + axe-core, Bun test runner
 - Code Quality: Biome 2.3.8
 
 ## Setup Commands
@@ -123,6 +123,7 @@ bun run test:codegen
 **Testing Guidelines:**
 - Write tests for all new components and utilities
 - Use Playwright for integration and e2e tests
+- Add every new page to `e2e/accessibility.spec.ts`, which runs axe (`@axe-core/playwright`) on it
 - Test files should be co-located with the code they test
 - Ensure all tests pass before committing changes
 
@@ -370,10 +371,18 @@ refactor: simplify form validation logic
 
 <!-- BEGIN:nextjs-agent-rules -->
 
-# This is NOT the Next.js you know
+## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

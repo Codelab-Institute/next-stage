@@ -16,7 +16,7 @@ A modern, type-safe Next.js starter template designed for AI-driven development.
 - **Form Validation**: Zod 4.4.3
 - **Icons**: lucide-react 1.28.0
 - **Linting & Formatting**: Biome 2.3.8
-- **Testing**: Playwright 1.61.1, Bun test runner
+- **Testing**: Playwright 1.61.1 + axe-core, Bun test runner
 - **Supply Chain Security**: Minimum Release Age
 
 ## Getting Started

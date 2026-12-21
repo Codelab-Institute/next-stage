@@ -9,7 +9,7 @@ alwaysApply: true
 ## Technology Stack
 - **Package Manager**: Bun 1.3.14
 - **Framework**: Next.js 16.3.6 with App Router
-- **Language**: TypeScript 7.0.2 (type-checking; TypeScript 6.0.3 kept as `typescript` for tooling that needs the JS API)
+- **Language**: TypeScript 7.1.2 (type-checking; TypeScript 6.0.3 kept as `typescript` for tooling that needs the JS API)
 - **Runtime**: React 19.2.8, React DOM 19.2.8
 - **UI Components**: shadcn/ui with Radix UI
 - **Styling**: Tailwind CSS 4.3.3

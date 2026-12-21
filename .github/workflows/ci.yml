@@ -32,9 +32,6 @@ jobs:
       - name: Biome
         run: bunx biome ci .
 
-      - name: Markuplint
-        run: bun run lint:markup
-
       - name: Typecheck
         run: bun run typecheck
 

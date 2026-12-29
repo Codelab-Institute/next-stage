@@ -26,11 +26,11 @@
     "upgradeps": "bunx upgradeps"
   },
   "dependencies": {
-    "@hono/zod-validator": "^0.9.1",
+    "@hono/zod-validator": "^0.9.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "hono": "^5.0.3",
-    "lucide-react": "^1.94.0",
+    "hono": "^5.0.6",
+    "lucide-react": "^1.96.0",
     "next": "^16.5.3",
     "next-themes": "^0.4.6",
     "react": "^19.3.1",
@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/bun": "^1.5.0",
